@@ -130,7 +130,7 @@ g.innerHTML='<p style="color:var(--leise)">Shorts werden geladen …</p>';
 fetch('shorts.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
  const L=(d.shorts||[]).filter(x=>/^[\w-]{6,20}$/.test(x.id));
  g.innerHTML=L.map(x=>`<a class="short" href="https://youtu.be/${esc(x.id)}" target="_blank" rel="noopener">${x.bild?`<img src="${esc(x.bild)}" alt="" loading="lazy">`:''}<span>${esc(x.titel)}</span></a>`).join('')||'<p>Noch keine Shorts.</p>';
- document.getElementById('anzahl').textContent=L.length+' Shorts';
+ document.getElementById('anzahl').textContent=(d.anzahl||L.length)+' Shorts';
  if(d.stand)document.getElementById('stand').textContent=deDatum(d.stand);
 }).catch(()=>{g.innerHTML='<p style="color:var(--leise)">Die Shorts konnten gerade nicht geladen werden.</p>'});
 const schritt=d=>{const k=g.querySelector('.short');g.scrollBy({left:d*((k?k.offsetWidth:180)+14)*2,behavior:'smooth'})};
