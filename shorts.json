@@ -1,7 +1,13 @@
 {
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "anzahl": 13,
  "shorts": [
+  {
+   "id": "beQ0vg4-kSU",
+   "titel": "Gähnst du gleich? Darum steckt Gähnen an",
+   "datum": "2026-12-09T21:20",
+   "bild": "img/t_beQ0vg4-kSU.jpg"
+  },
   {
    "id": "7HFJQnhRc2A",
    "titel": "Siehst du hier ein Gesicht? Dein Gehirn trickst dich aus!",
@@ -67,12 +73,6 @@
    "titel": "Verabreden ohne Handy? So lief das 1985 wirklich",
    "datum": "2026-12-03T17:45",
    "bild": "img/t_pz0r_nlID5g.jpg"
-  },
-  {
-   "id": "SirFjUJ4URs",
-   "titel": "Teller heiß, Essen kalt? Darum spinnt deine Mikrowelle nicht",
-   "datum": "2026-12-03T16:00",
-   "bild": "img/t_SirFjUJ4URs.jpg"
   }
  ]
 }
