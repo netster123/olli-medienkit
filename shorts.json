@@ -1,7 +1,13 @@
 {
- "stand": "2026-12-09",
- "anzahl": 13,
+ "stand": "2026-12-10",
+ "anzahl": 14,
  "shorts": [
+  {
+   "id": "QM10L449CFY",
+   "titel": "Weihnachtslied im Kopf? So wirst du den Ohrwurm los",
+   "datum": "2026-12-10T16:00",
+   "bild": "img/t_QM10L449CFY.jpg"
+  },
   {
    "id": "beQ0vg4-kSU",
    "titel": "Gähnst du gleich? Darum steckt Gähnen an",
@@ -67,12 +73,6 @@
    "titel": "So hören dich alle anderen wirklich",
    "datum": "2026-12-04T17:02",
    "bild": "img/t_UfJvf5JKHhY.jpg"
-  },
-  {
-   "id": "pz0r_nlID5g",
-   "titel": "Verabreden ohne Handy? So lief das 1985 wirklich",
-   "datum": "2026-12-03T17:45",
-   "bild": "img/t_pz0r_nlID5g.jpg"
   }
  ]
 }
