@@ -1,7 +1,13 @@
 {
- "stand": "2026-12-10",
- "anzahl": 14,
+ "stand": "2026-12-11",
+ "anzahl": 15,
  "shorts": [
+  {
+   "id": "O73ycDRH9e8",
+   "titel": "Rosenkohl schmeckt dir bitter? Das liegt an deinen Genen",
+   "datum": "2026-12-11T17:00",
+   "bild": "img/t_O73ycDRH9e8.jpg"
+  },
   {
    "id": "QM10L449CFY",
    "titel": "Weihnachtslied im Kopf? So wirst du den Ohrwurm los",
@@ -67,12 +73,6 @@
    "titel": "Warum schmeckt Orangensaft nach dem Zähneputzen so eklig?",
    "datum": "2026-12-04T18:00",
    "bild": "img/t_WTOaZdrApFo.jpg"
-  },
-  {
-   "id": "UfJvf5JKHhY",
-   "titel": "So hören dich alle anderen wirklich",
-   "datum": "2026-12-04T17:02",
-   "bild": "img/t_UfJvf5JKHhY.jpg"
   }
  ]
 }
