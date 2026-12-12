@@ -1,7 +1,13 @@
 {
  "stand": "2026-12-12",
- "anzahl": 16,
+ "anzahl": 17,
  "shorts": [
+  {
+   "id": "orFbe4mkogY",
+   "titel": "Würdest du diesen Koffer blind kaufen? Das steckt wirklich drin",
+   "datum": "2026-12-12T18:00",
+   "bild": "img/t_orFbe4mkogY.jpg"
+  },
   {
    "id": "mpi2tPW_SR4",
    "titel": "Deine leeren Druckerpatronen sind Geld wert? Wer sie wirklich kauft",
@@ -67,12 +73,6 @@
    "titel": "30 % Akku – und das Handy geht aus? Darum ist es nicht kaputt",
    "datum": "2026-12-05T18:30",
    "bild": "img/t_kZ4eMEOWjSA.jpg"
-  },
-  {
-   "id": "Hlxyp8c0yck",
-   "titel": "Stell dir vor, die Erde hört auf, sich zu drehen",
-   "datum": "2026-12-05T14:30",
-   "bild": "img/t_Hlxyp8c0yck.jpg"
   }
  ]
 }
