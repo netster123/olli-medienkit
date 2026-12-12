@@ -1,7 +1,13 @@
 {
- "stand": "2026-12-11",
+ "stand": "2026-12-12",
  "anzahl": 16,
  "shorts": [
+  {
+   "id": "mpi2tPW_SR4",
+   "titel": "Deine leeren Druckerpatronen sind Geld wert? Wer sie wirklich kauft",
+   "datum": "2026-12-12T14:32",
+   "bild": "img/t_mpi2tPW_SR4.jpg"
+  },
   {
    "id": "O73ycDRH9e8",
    "titel": "Rosenkohl schmeckt dir bitter? Das liegt an deinen Genen",
@@ -67,12 +73,6 @@
    "titel": "Stell dir vor, die Erde hört auf, sich zu drehen",
    "datum": "2026-12-05T14:30",
    "bild": "img/t_Hlxyp8c0yck.jpg"
-  },
-  {
-   "id": "WTOaZdrApFo",
-   "titel": "Warum schmeckt Orangensaft nach dem Zähneputzen so eklig?",
-   "datum": "2026-12-04T18:00",
-   "bild": "img/t_WTOaZdrApFo.jpg"
   }
  ]
 }
