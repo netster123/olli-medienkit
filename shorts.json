@@ -1,7 +1,13 @@
 {
- "stand": "2026-12-12",
- "anzahl": 17,
+ "stand": "2026-12-13",
+ "anzahl": 18,
  "shorts": [
+  {
+   "id": "kpL3pSyGyMk",
+   "titel": "Brille beschlägt sofort? Kauf kein teures Spray!",
+   "datum": "2026-12-13T14:00",
+   "bild": "img/t_kpL3pSyGyMk.jpg"
+  },
   {
    "id": "orFbe4mkogY",
    "titel": "Würdest du diesen Koffer blind kaufen? Das steckt wirklich drin",
@@ -67,12 +73,6 @@
    "titel": "So sehen dich alle anderen wirklich",
    "datum": "2026-12-06T15:39",
    "bild": "img/t_UyLpfxbeQq0.jpg"
-  },
-  {
-   "id": "kZ4eMEOWjSA",
-   "titel": "30 % Akku – und das Handy geht aus? Darum ist es nicht kaputt",
-   "datum": "2026-12-05T18:30",
-   "bild": "img/t_kZ4eMEOWjSA.jpg"
   }
  ]
 }
