@@ -1,7 +1,13 @@
 {
  "stand": "2026-12-13",
- "anzahl": 18,
+ "anzahl": 19,
  "shorts": [
+  {
+   "id": "-ZNY7TX_oGs",
+   "titel": "Niesen mit offenen Augen? Was dann wirklich passiert",
+   "datum": "2026-12-13T18:00",
+   "bild": "img/t_-ZNY7TX_oGs.jpg"
+  },
   {
    "id": "kpL3pSyGyMk",
    "titel": "Brille beschlägt sofort? Kauf kein teures Spray!",
@@ -67,12 +73,6 @@
    "titel": "Warum wurden Kettensägen erfunden? Nicht für Bäume!",
    "datum": "2026-12-06T19:00",
    "bild": "img/t_jdIJ_Rwwptg.jpg"
-  },
-  {
-   "id": "UyLpfxbeQq0",
-   "titel": "So sehen dich alle anderen wirklich",
-   "datum": "2026-12-06T15:39",
-   "bild": "img/t_UyLpfxbeQq0.jpg"
   }
  ]
 }
