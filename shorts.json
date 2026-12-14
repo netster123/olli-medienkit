@@ -1,7 +1,13 @@
 {
- "stand": "2026-12-13",
- "anzahl": 19,
+ "stand": "2026-12-14",
+ "anzahl": 20,
  "shorts": [
+  {
+   "id": "CtkTIlQ3lJ0",
+   "titel": "Kitzel dich mal selbst Warum klappt das nicht?",
+   "datum": "2026-12-14T17:00",
+   "bild": "img/t_CtkTIlQ3lJ0.jpg"
+  },
   {
    "id": "-ZNY7TX_oGs",
    "titel": "Niesen mit offenen Augen? Was dann wirklich passiert",
@@ -67,12 +73,6 @@
    "titel": "Hast du eine innere Stimme? 5–10 % haben keine!",
    "datum": "2026-12-07T16:00",
    "bild": "img/t_7YPtMCs5-8Y.jpg"
-  },
-  {
-   "id": "jdIJ_Rwwptg",
-   "titel": "Warum wurden Kettensägen erfunden? Nicht für Bäume!",
-   "datum": "2026-12-06T19:00",
-   "bild": "img/t_jdIJ_Rwwptg.jpg"
   }
  ]
 }
