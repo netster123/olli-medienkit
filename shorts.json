@@ -1,7 +1,13 @@
 {
- "stand": "2026-12-14",
- "anzahl": 20,
+ "stand": "2026-12-15",
+ "anzahl": 21,
  "shorts": [
+  {
+   "id": "CpgfC9VTyME",
+   "titel": "Bei Oma gibt es kein „satt“ Warte aufs Ende",
+   "datum": "2026-12-15T16:15",
+   "bild": "img/t_CpgfC9VTyME.jpg"
+  },
   {
    "id": "CtkTIlQ3lJ0",
    "titel": "Kitzel dich mal selbst Warum klappt das nicht?",
@@ -67,12 +73,6 @@
    "titel": "Dieser Trick übernimmt deinen Arm (Kohnstamm-Effekt)",
    "datum": "2026-12-07T19:00",
    "bild": "img/t_2XY_pMBMR0c.jpg"
-  },
-  {
-   "id": "7YPtMCs5-8Y",
-   "titel": "Hast du eine innere Stimme? 5–10 % haben keine!",
-   "datum": "2026-12-07T16:00",
-   "bild": "img/t_7YPtMCs5-8Y.jpg"
   }
  ]
 }
