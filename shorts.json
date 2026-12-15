@@ -1,7 +1,13 @@
 {
  "stand": "2026-12-15",
- "anzahl": 21,
+ "anzahl": 22,
  "shorts": [
+  {
+   "id": "JBrI1zpjC3Q",
+   "titel": "Warum kriegst du im Winter dauernd einen Schlag an der Türklinke?",
+   "datum": "2026-12-15T18:45",
+   "bild": "img/t_JBrI1zpjC3Q.jpg"
+  },
   {
    "id": "CpgfC9VTyME",
    "titel": "Bei Oma gibt es kein „satt“ Warte aufs Ende",
@@ -67,12 +73,6 @@
    "titel": "Ich lese deine Gedanken (Mathe-Trick zum Nachmachen)",
    "datum": "2026-12-08T16:00",
    "bild": "img/t_YJwB968u-Pw.jpg"
-  },
-  {
-   "id": "2XY_pMBMR0c",
-   "titel": "Dieser Trick übernimmt deinen Arm (Kohnstamm-Effekt)",
-   "datum": "2026-12-07T19:00",
-   "bild": "img/t_2XY_pMBMR0c.jpg"
   }
  ]
 }
