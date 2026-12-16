@@ -1,7 +1,13 @@
 {
- "stand": "2026-12-15",
- "anzahl": 22,
+ "stand": "2026-12-16",
+ "anzahl": 23,
  "shorts": [
+  {
+   "id": "qGiKBwp-Pik",
+   "titel": "„Ich hab keinen Hunger“ – 1950 vs. heute vs. 2050 Warum isst du trotzdem mit?",
+   "datum": "2026-12-16T18:00",
+   "bild": "img/t_qGiKBwp-Pik.jpg"
+  },
   {
    "id": "JBrI1zpjC3Q",
    "titel": "Warum kriegst du im Winter dauernd einen Schlag an der Türklinke?",
@@ -67,12 +73,6 @@
    "titel": "Siehst du hier ein Gesicht? Dein Gehirn trickst dich aus!",
    "datum": "2026-12-08T18:00",
    "bild": "img/t_7HFJQnhRc2A.jpg"
-  },
-  {
-   "id": "YJwB968u-Pw",
-   "titel": "Ich lese deine Gedanken (Mathe-Trick zum Nachmachen)",
-   "datum": "2026-12-08T16:00",
-   "bild": "img/t_YJwB968u-Pw.jpg"
   }
  ]
 }
