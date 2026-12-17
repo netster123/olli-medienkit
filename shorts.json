@@ -1,7 +1,13 @@
 {
  "stand": "2026-12-17",
- "anzahl": 24,
+ "anzahl": 25,
  "shorts": [
+  {
+   "id": "3237Eka_Ttc",
+   "titel": "So siehst du in 1.000 Jahren aus Schau in den Spiegel!",
+   "datum": "2026-12-17T18:00",
+   "bild": "img/t_3237Eka_Ttc.jpg"
+  },
   {
    "id": "8ERZhID2Nd0",
    "titel": "Deine Stimme ruft Mama an Aber du bist es nicht!",
@@ -67,12 +73,6 @@
    "titel": "Weihnachtslied im Kopf? So wirst du den Ohrwurm los",
    "datum": "2026-12-10T16:00",
    "bild": "img/t_QM10L449CFY.jpg"
-  },
-  {
-   "id": "beQ0vg4-kSU",
-   "titel": "Gähnst du gleich? Darum steckt Gähnen an",
-   "datum": "2026-12-09T21:20",
-   "bild": "img/t_beQ0vg4-kSU.jpg"
   }
  ]
 }
