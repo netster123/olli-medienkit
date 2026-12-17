@@ -1,7 +1,13 @@
 {
- "stand": "2026-12-16",
- "anzahl": 23,
+ "stand": "2026-12-17",
+ "anzahl": 24,
  "shorts": [
+  {
+   "id": "8ERZhID2Nd0",
+   "titel": "Deine Stimme ruft Mama an Aber du bist es nicht!",
+   "datum": "2026-12-17T16:45",
+   "bild": "img/t_8ERZhID2Nd0.jpg"
+  },
   {
    "id": "qGiKBwp-Pik",
    "titel": "„Ich hab keinen Hunger“ – 1950 vs. heute vs. 2050 Warum isst du trotzdem mit?",
@@ -67,12 +73,6 @@
    "titel": "Gähnst du gleich? Darum steckt Gähnen an",
    "datum": "2026-12-09T21:20",
    "bild": "img/t_beQ0vg4-kSU.jpg"
-  },
-  {
-   "id": "7HFJQnhRc2A",
-   "titel": "Siehst du hier ein Gesicht? Dein Gehirn trickst dich aus!",
-   "datum": "2026-12-08T18:00",
-   "bild": "img/t_7HFJQnhRc2A.jpg"
   }
  ]
 }
