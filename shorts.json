@@ -1,7 +1,13 @@
 {
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "anzahl": 26,
  "shorts": [
+  {
+   "id": "reXoDCAUWPc",
+   "titel": "Olli erklärt's: Verrückte Alltagsfragen, kurz erklärt!",
+   "datum": "2026-12-18T14:59",
+   "bild": "img/t_reXoDCAUWPc.jpg"
+  },
   {
    "id": "3237Eka_Ttc",
    "titel": "So siehst du in 1.000 Jahren aus Schau in den Spiegel!",
@@ -67,12 +73,6 @@
    "titel": "Rosenkohl schmeckt dir bitter? Das liegt an deinen Genen",
    "datum": "2026-12-11T17:00",
    "bild": "img/t_O73ycDRH9e8.jpg"
-  },
-  {
-   "id": "QM10L449CFY",
-   "titel": "Weihnachtslied im Kopf? So wirst du den Ohrwurm los",
-   "datum": "2026-12-10T16:00",
-   "bild": "img/t_QM10L449CFY.jpg"
   }
  ]
 }
