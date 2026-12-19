@@ -1,7 +1,13 @@
 {
  "stand": "2026-12-19",
- "anzahl": 26,
+ "anzahl": 27,
  "shorts": [
+  {
+   "id": "zBtQN4u90XI",
+   "titel": "Handy vibriert, obwohl nichts kam? Das ist dein Gehirn!",
+   "datum": "2026-12-19T18:15",
+   "bild": "img/t_zBtQN4u90XI.jpg"
+  },
   {
    "id": "hnESaKeVA7M",
    "titel": "Wenn die GANZE Familie beim Auspacken zuschaut",
@@ -67,12 +73,6 @@
    "titel": "Deine leeren Druckerpatronen sind Geld wert? Wer sie wirklich kauft",
    "datum": "2026-12-12T14:32",
    "bild": "img/t_mpi2tPW_SR4.jpg"
-  },
-  {
-   "id": "O73ycDRH9e8",
-   "titel": "Rosenkohl schmeckt dir bitter? Das liegt an deinen Genen",
-   "datum": "2026-12-11T17:00",
-   "bild": "img/t_O73ycDRH9e8.jpg"
   }
  ]
 }
