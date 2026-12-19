@@ -1,7 +1,13 @@
 {
- "stand": "2026-12-18",
+ "stand": "2026-12-19",
  "anzahl": 27,
  "shorts": [
+  {
+   "id": "hnESaKeVA7M",
+   "titel": "Wenn die GANZE Familie beim Auspacken zuschaut",
+   "datum": "2026-12-19T15:23",
+   "bild": "img/t_hnESaKeVA7M.jpg"
+  },
   {
    "id": "reXoDCAUWPc",
    "titel": "Olli erklärt's: Verrückte Alltagsfragen, kurz erklärt!",
@@ -67,12 +73,6 @@
    "titel": "Deine leeren Druckerpatronen sind Geld wert? Wer sie wirklich kauft",
    "datum": "2026-12-12T14:32",
    "bild": "img/t_mpi2tPW_SR4.jpg"
-  },
-  {
-   "id": "O73ycDRH9e8",
-   "titel": "Rosenkohl schmeckt dir bitter? Das liegt an deinen Genen",
-   "datum": "2026-12-11T17:00",
-   "bild": "img/t_O73ycDRH9e8.jpg"
   }
  ]
 }
