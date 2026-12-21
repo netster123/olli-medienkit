@@ -1,7 +1,13 @@
 {
- "stand": "2026-12-20",
- "anzahl": 29,
+ "stand": "2026-12-21",
+ "anzahl": 30,
  "shorts": [
+  {
+   "id": "drXJoB-9r8Q",
+   "titel": "7 Tricks, mit denen dein Gehirn dich jeden Tag reinlegt",
+   "datum": "2026-12-21T14:00",
+   "bild": "img/t_drXJoB-9r8Q.jpg"
+  },
   {
    "id": "GOmRWlNOfr4",
    "titel": "Nimmt dir die KI den Job weg? Mach diesen Test!",
@@ -67,12 +73,6 @@
    "titel": "Niesen mit offenen Augen? Was dann wirklich passiert",
    "datum": "2026-12-13T18:00",
    "bild": "img/t_-ZNY7TX_oGs.jpg"
-  },
-  {
-   "id": "kpL3pSyGyMk",
-   "titel": "Brille beschlägt sofort? Kauf kein teures Spray!",
-   "datum": "2026-12-13T14:00",
-   "bild": "img/t_kpL3pSyGyMk.jpg"
   }
  ]
 }
