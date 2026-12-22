@@ -1,7 +1,13 @@
 {
- "stand": "2026-12-21",
- "anzahl": 31,
+ "stand": "2026-12-22",
+ "anzahl": 32,
  "shorts": [
+  {
+   "id": "JXICtBl86W8",
+   "titel": "Kannst du 150 Jahre alt werden?",
+   "datum": "2026-12-22T17:04",
+   "bild": "img/t_JXICtBl86W8.jpg"
+  },
   {
    "id": "zS6O53DbUmw",
    "titel": "So sieht dein Handy in 100 Jahren aus",
@@ -67,12 +73,6 @@
    "titel": "Bei Oma gibt es kein „satt“ Warte aufs Ende",
    "datum": "2026-12-15T16:15",
    "bild": "img/t_CpgfC9VTyME.jpg"
-  },
-  {
-   "id": "CtkTIlQ3lJ0",
-   "titel": "Kitzel dich mal selbst Warum klappt das nicht?",
-   "datum": "2026-12-14T17:00",
-   "bild": "img/t_CtkTIlQ3lJ0.jpg"
   }
  ]
 }
