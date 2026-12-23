@@ -1,7 +1,13 @@
 {
- "stand": "2026-12-22",
- "anzahl": 32,
+ "stand": "2026-12-23",
+ "anzahl": 33,
  "shorts": [
+  {
+   "id": "rHTa_x6ufKs",
+   "titel": "Dein Enkel findet dein Handy – und alles ist weg",
+   "datum": "2026-12-23T15:00",
+   "bild": "img/t_rHTa_x6ufKs.jpg"
+  },
   {
    "id": "JXICtBl86W8",
    "titel": "Kannst du 150 Jahre alt werden?",
@@ -67,12 +73,6 @@
    "titel": "Warum kriegst du im Winter dauernd einen Schlag an der Türklinke?",
    "datum": "2026-12-15T18:45",
    "bild": "img/t_JBrI1zpjC3Q.jpg"
-  },
-  {
-   "id": "CpgfC9VTyME",
-   "titel": "Bei Oma gibt es kein „satt“ Warte aufs Ende",
-   "datum": "2026-12-15T16:15",
-   "bild": "img/t_CpgfC9VTyME.jpg"
   }
  ]
 }
