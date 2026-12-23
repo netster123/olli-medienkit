@@ -1,7 +1,13 @@
 {
  "stand": "2026-12-23",
- "anzahl": 33,
+ "anzahl": 34,
  "shorts": [
+  {
+   "id": "4e9XXZR7y3c",
+   "titel": "Ich sage deine Zukunft voraus Und du glaubst mir!",
+   "datum": "2026-12-23T16:30",
+   "bild": "img/t_4e9XXZR7y3c.jpg"
+  },
   {
    "id": "rHTa_x6ufKs",
    "titel": "Dein Enkel findet dein Handy – und alles ist weg",
@@ -67,12 +73,6 @@
    "titel": "„Ich hab keinen Hunger“ – 1950 vs. heute vs. 2050 Warum isst du trotzdem mit?",
    "datum": "2026-12-16T18:00",
    "bild": "img/t_qGiKBwp-Pik.jpg"
-  },
-  {
-   "id": "JBrI1zpjC3Q",
-   "titel": "Warum kriegst du im Winter dauernd einen Schlag an der Türklinke?",
-   "datum": "2026-12-15T18:45",
-   "bild": "img/t_JBrI1zpjC3Q.jpg"
   }
  ]
 }
