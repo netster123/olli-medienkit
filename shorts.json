@@ -1,7 +1,13 @@
 {
- "stand": "2026-12-23",
- "anzahl": 34,
+ "stand": "2026-12-24",
+ "anzahl": 35,
  "shorts": [
+  {
+   "id": "Nx1gQpcqaEw",
+   "titel": "Insekten essen: Das liegt bald auf deinem Teller",
+   "datum": "2026-12-24T14:30",
+   "bild": "img/t_Nx1gQpcqaEw.jpg"
+  },
   {
    "id": "4e9XXZR7y3c",
    "titel": "Zukunft vorhersagen: Warum du Wahrsagern glaubst",
@@ -67,12 +73,6 @@
    "titel": "Deine Stimme ruft Mama an Aber du bist es nicht!",
    "datum": "2026-12-17T16:45",
    "bild": "img/t_8ERZhID2Nd0.jpg"
-  },
-  {
-   "id": "qGiKBwp-Pik",
-   "titel": "„Ich hab keinen Hunger“ – 1950 vs. heute vs. 2050 Warum isst du trotzdem mit?",
-   "datum": "2026-12-16T18:00",
-   "bild": "img/t_qGiKBwp-Pik.jpg"
   }
  ]
 }
