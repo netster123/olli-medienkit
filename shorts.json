@@ -1,7 +1,13 @@
 {
- "stand": "2026-12-24",
- "anzahl": 35,
+ "stand": "2026-12-25",
+ "anzahl": 36,
  "shorts": [
+  {
+   "id": "kzNZmXuT_dU",
+   "titel": "Leben auf dem Mars: Dein erster Tag Halt die Luft an!",
+   "datum": "2026-12-25T19:15",
+   "bild": "img/t_kzNZmXuT_dU.jpg"
+  },
   {
    "id": "Nx1gQpcqaEw",
    "titel": "Insekten essen: Das liegt bald auf deinem Teller",
@@ -67,12 +73,6 @@
    "titel": "So siehst du in 1.000 Jahren aus Schau in den Spiegel!",
    "datum": "2026-12-17T18:00",
    "bild": "img/t_3237Eka_Ttc.jpg"
-  },
-  {
-   "id": "8ERZhID2Nd0",
-   "titel": "Deine Stimme ruft Mama an Aber du bist es nicht!",
-   "datum": "2026-12-17T16:45",
-   "bild": "img/t_8ERZhID2Nd0.jpg"
   }
  ]
 }
