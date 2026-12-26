@@ -1,7 +1,13 @@
 {
- "stand": "2026-12-25",
+ "stand": "2026-12-26",
  "anzahl": 37,
  "shorts": [
+  {
+   "id": "k0sxj0EIHOs",
+   "titel": "Pfand sammeln: Was verdienst du in 3 Stunden?",
+   "datum": "2026-12-26T15:29",
+   "bild": "img/t_k0sxj0EIHOs.jpg"
+  },
   {
    "id": "kzNZmXuT_dU",
    "titel": "Leben auf dem Mars: Dein erster Tag Halt die Luft an!",
@@ -67,12 +73,6 @@
    "titel": "Geschenke auspacken: Wenn die GANZE Familie zuschaut",
    "datum": "2026-12-19T15:23",
    "bild": "img/t_hnESaKeVA7M.jpg"
-  },
-  {
-   "id": "3237Eka_Ttc",
-   "titel": "So siehst du in 1.000 Jahren aus Schau in den Spiegel!",
-   "datum": "2026-12-17T18:00",
-   "bild": "img/t_3237Eka_Ttc.jpg"
   }
  ]
 }
