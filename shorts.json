@@ -1,7 +1,13 @@
 {
- "stand": "2026-12-26",
- "anzahl": 37,
+ "stand": "2026-12-27",
+ "anzahl": 38,
  "shorts": [
+  {
+   "id": "zTA5SfK2q4E",
+   "titel": "Testkäufer werden: Bezahlt fürs Essengehen?",
+   "datum": "2026-12-27T15:30",
+   "bild": "img/t_zTA5SfK2q4E.jpg"
+  },
   {
    "id": "k0sxj0EIHOs",
    "titel": "Pfand sammeln: Was verdienst du in 3 Stunden?",
@@ -67,12 +73,6 @@
    "titel": "Handy vibriert, obwohl nichts kam? Das ist dein Gehirn!",
    "datum": "2026-12-19T18:15",
    "bild": "img/t_zBtQN4u90XI.jpg"
-  },
-  {
-   "id": "hnESaKeVA7M",
-   "titel": "Geschenke auspacken: Wenn die GANZE Familie zuschaut",
-   "datum": "2026-12-19T15:23",
-   "bild": "img/t_hnESaKeVA7M.jpg"
   }
  ]
 }
