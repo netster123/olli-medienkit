@@ -1,7 +1,13 @@
 {
- "stand": "2026-12-27",
+ "stand": "2026-12-28",
  "anzahl": 39,
  "shorts": [
+  {
+   "id": "ZbGsiJY_QKA",
+   "titel": "Welches Paket ist schwerer? Deine Arme lügen!",
+   "datum": "2026-12-28T14:43",
+   "bild": "img/t_ZbGsiJY_QKA.jpg"
+  },
   {
    "id": "zTA5SfK2q4E",
    "titel": "Testkäufer werden: Bezahlt fürs Essengehen?",
@@ -67,12 +73,6 @@
    "titel": "Fliegendes Auto: Warum hast du noch keins?",
    "datum": "2026-12-20T14:15",
    "bild": "img/t_YO44NmZA2zE.jpg"
-  },
-  {
-   "id": "zBtQN4u90XI",
-   "titel": "Handy vibriert, obwohl nichts kam? Das ist dein Gehirn!",
-   "datum": "2026-12-19T18:15",
-   "bild": "img/t_zBtQN4u90XI.jpg"
   }
  ]
 }
