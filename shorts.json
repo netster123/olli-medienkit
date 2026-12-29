@@ -1,7 +1,13 @@
 {
- "stand": "2026-12-28",
- "anzahl": 39,
+ "stand": "2026-12-29",
+ "anzahl": 40,
  "shorts": [
+  {
+   "id": "irQNIwUK_Qc",
+   "titel": "Vorsatz nach 21 Tagen geschafft? So lange dauert es wirklich",
+   "datum": "2026-12-29T14:30",
+   "bild": "img/t_irQNIwUK_Qc.jpg"
+  },
   {
    "id": "ZbGsiJY_QKA",
    "titel": "Welches Paket ist schwerer? Deine Arme lügen!",
@@ -67,12 +73,6 @@
    "titel": "KI ersetzt Jobs: Ist deiner auch dabei? Mach den Test!",
    "datum": "2026-12-20T18:15",
    "bild": "img/t_GOmRWlNOfr4.jpg"
-  },
-  {
-   "id": "YO44NmZA2zE",
-   "titel": "Fliegendes Auto: Warum hast du noch keins?",
-   "datum": "2026-12-20T14:15",
-   "bild": "img/t_YO44NmZA2zE.jpg"
   }
  ]
 }
