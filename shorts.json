@@ -1,7 +1,13 @@
 {
- "stand": "2026-12-29",
+ "stand": "2026-12-30",
  "anzahl": 41,
  "shorts": [
+  {
+   "id": "LExiu1SLx-k",
+   "titel": "Silvester-Rakete: Zähl bis zum Knall! Das verrät er dir",
+   "datum": "2026-12-30T15:23",
+   "bild": "img/t_LExiu1SLx-k.jpg"
+  },
   {
    "id": "irQNIwUK_Qc",
    "titel": "Vorsatz nach 21 Tagen geschafft? So lange dauert es wirklich",
@@ -67,12 +73,6 @@
    "titel": "7 Tricks, mit denen dein Gehirn dich jeden Tag reinlegt",
    "datum": "2026-12-21T14:00",
    "bild": "img/t_drXJoB-9r8Q.jpg"
-  },
-  {
-   "id": "GOmRWlNOfr4",
-   "titel": "KI ersetzt Jobs: Ist deiner auch dabei? Mach den Test!",
-   "datum": "2026-12-20T18:15",
-   "bild": "img/t_GOmRWlNOfr4.jpg"
   }
  ]
 }
