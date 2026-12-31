@@ -1,7 +1,13 @@
 {
- "stand": "2026-12-30",
+ "stand": "2026-12-31",
  "anzahl": 42,
  "shorts": [
+  {
+   "id": "QAzlJI6t-iM",
+   "titel": "Schau auf die Uhr! ⏱ Bleibt sie kurz stehen?",
+   "datum": "2026-12-31T14:35",
+   "bild": "img/t_QAzlJI6t-iM.jpg"
+  },
   {
    "id": "LExiu1SLx-k",
    "titel": "Silvester-Rakete: Zähl bis zum Knall! Das verrät er dir",
@@ -67,12 +73,6 @@
    "titel": "Handy der Zukunft: So sieht es in 100 Jahren aus",
    "datum": "2026-12-21T14:35",
    "bild": "img/t_zS6O53DbUmw.jpg"
-  },
-  {
-   "id": "drXJoB-9r8Q",
-   "titel": "7 Tricks, mit denen dein Gehirn dich jeden Tag reinlegt",
-   "datum": "2026-12-21T14:00",
-   "bild": "img/t_drXJoB-9r8Q.jpg"
   }
  ]
 }
