@@ -1,7 +1,13 @@
 {
- "stand": "2026-12-31",
- "anzahl": 42,
+ "stand": "2027-01-01",
+ "anzahl": 43,
  "shorts": [
+  {
+   "id": "ufYgSD90qGg",
+   "titel": "2038-Problem: In dieser Nacht springt die Zeit auf 1901",
+   "datum": "2027-01-01T16:00",
+   "bild": "img/t_ufYgSD90qGg.jpg"
+  },
   {
    "id": "QAzlJI6t-iM",
    "titel": "Schau auf die Uhr! ⏱ Bleibt sie kurz stehen?",
@@ -67,12 +73,6 @@
    "titel": "Wie alt kann ein Mensch werden? Schaffst du 150?",
    "datum": "2026-12-22T17:04",
    "bild": "img/t_JXICtBl86W8.jpg"
-  },
-  {
-   "id": "zS6O53DbUmw",
-   "titel": "Handy der Zukunft: So sieht es in 100 Jahren aus",
-   "datum": "2026-12-21T14:35",
-   "bild": "img/t_zS6O53DbUmw.jpg"
   }
  ]
 }
